@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Ankit Kumar Gupta, Security Operations Engineer."
+    />
+    <title>Ankit Kumar Gupta // Security Operations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Back to top">
+        <span class="brand-mark">AKG</span>
+        <span>SECOPS / 01</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">01 Work</a>
+        <a href="#experience">02 Experience</a>
+        <a href="#arsenal">03 Arsenal</a>
+        <a href="#contact">04 Contact</a>
+      </nav>
+      <a class="status" href="mailto:kumarguptaankit189@gmail.com">
+        <i></i> Available
+      </a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span>●</span> ACTIVE / SECURITY OPERATIONS ENGINEER</p>
+          <h1>I find the signal<br />in the <em>noise.</em></h1>
+          <p class="intro">
+            I am <strong>Ankit Kumar Gupta</strong>, a SOC engineer turning hostile
+            telemetry into clear decisions, contained incidents, and stronger defenses.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">Explore my work <span>↗</span></a>
+            <a class="button ghost" href="mailto:kumarguptaankit189@gmail.com">Initiate contact</a>
+          </div>
+        </div>
+
+        <aside class="terminal-card reveal" aria-label="Security operations status">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <b>ankit@secops:~</b>
+          </div>
+          <div class="terminal-body">
+            <p><span>$</span> whoami</p>
+            <h2 class="terminal-name" aria-label="ankit_kumar_gupta"><span id="typed-name"></span><i aria-hidden="true"></i></h2>
+            <dl>
+              <div><dt>role</dt><dd>Security Operations Engineer</dd></div>
+              <div><dt>base</dt><dd>Bengaluru, India</dd></div>
+              <div><dt>focus</dt><dd>SOC / IR / Threat Hunting</dd></div>
+              <div><dt>experience</dt><dd>3.5+ years</dd></div>
+            </dl>
+            <div class="prompt"><span>$</span> <b class="typing">defend --always-on</b><i></i></div>
+          </div>
+        </aside>
+
+        <div class="hero-metrics reveal">
+          <div><strong>99%</strong><span>faster acknowledgements</span></div>
+          <div><strong>15m → 10s</strong><span>MTA improvement</span></div>
+          <div><strong>3.5+</strong><span>years in operations</span></div>
+        </div>
+      </section>
+
+      <section class="manifesto">
+        <p class="section-label">[ 00 / OPERATING PRINCIPLE ]</p>
+        <p>
+          Security is not a dashboard. It is a sequence of
+          <span>questions</span>—what changed, how did it happen, and what happens next.
+        </p>
+      </section>
+
+      <section class="work section" id="work">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">[ 01 / SELECTED OPERATIONS ]</p>
+            <h2>Investigations that<br />moved the needle.</h2>
+          </div>
+          <p>A selection of engineering and operational impact drawn from my experience.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project project-featured">
+            <div class="project-index">CASE / 001</div>
+            <div class="radar" aria-hidden="true">
+              <div class="radar-ring ring-one"></div>
+              <div class="radar-ring ring-two"></div>
+              <div class="radar-sweep"></div>
+              <div class="radar-dot dot-one"></div>
+              <div class="radar-dot dot-two"></div>
+            </div>
+            <div class="project-copy">
+              <p class="project-type">SOAR / AUTOMATION</p>
+              <h3>Response at machine speed.</h3>
+              <p>
+                Python- and Selenium-driven Tines workflows for investigation, enrichment,
+                reporting, and acknowledgement.
+              </p>
+              <div class="impact"><strong>15 min → 10 sec</strong><span>MTA</span></div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">CASE / 002</div>
+            <p class="project-type">THREAT MITIGATION</p>
+            <h3>Domain Impersonation Takedown</h3>
+            <p>
+              Automated discovery of lookalike domains and abuse reporting to registrars,
+              reducing manual effort and phishing domain lifespans.
+            </p>
+            <div class="tags"><span>Tines</span><span>Python</span><span>SOAR</span></div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">CASE / 003</div>
+            <p class="project-type">IDENTITY / BLOCKCHAIN</p>
+            <h3>UNI-KYC on Ethereum</h3>
+            <p>
+              Decentralized single-instance identity verification designed to remove a
+              central point of failure and protect immutable records.
+            </p>
+            <div class="tags"><span>Solidity</span><span>React</span><span>IPFS</span></div>
+          </article>
+
+          <article class="project">
+            <div class="project-index">CASE / 004</div>
+            <p class="project-type">THREAT INTELLIGENCE / IP REPUTATION</p>
+            <h3>IP Info</h3>
+            <p>
+              Flask-based IP intelligence lookup for IPv4 and IPv6 addresses, correlating
+              reputation and proxy data from AbuseIPDB, VirusTotal, and ProxyCheck.
+            </p>
+            <div class="tags"><span>Python</span><span>Flask</span><span>OSINT</span></div>
+            <a class="project-link" href="https://github.com/Jazzsankit/IP_Info" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+
+          <article class="project">
+            <div class="project-index">CASE / 005</div>
+            <p class="project-type">CYBERSECURITY MEDIA / AUTOMATION</p>
+            <h3>CyberKhabar</h3>
+            <p>
+              Cybersecurity news platform with concise sourced stories and an optional
+              CyberTube video section, backed by scheduled Cloudflare updates and automated content workflows.
+            </p>
+            <div class="tags"><span>Python</span><span>Cloudflare</span><span>News Automation</span></div>
+            <a class="project-link" href="https://github.com/Jazzsankit/CyberTube-main" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience section" id="experience">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">[ 02 / FIELD LOG ]</p>
+            <h2>Built in the SOC.<br />Proven under pressure.</h2>
+          </div>
+        </div>
+        <div class="timeline">
+          <article>
+            <div class="timeline-meta"><span>2025 — PRESENT</span><i></i></div>
+            <div>
+              <h3>Ferguson</h3>
+              <p class="role">Security Operations Engineer</p>
+              <p>
+                Leading incident investigations across Sentinel, CrowdStrike Falcon,
+                and Defender XDR—from triage through recovery and post-incident review.
+              </p>
+              <ul>
+                <li>Lead triage and response for malware, credential compromise, suspicious authentication, privilege escalation, and lateral movement across SIEM, EDR, email, identity, and cloud alerts.</li>
+                <li>Investigate phishing, BEC, spoofing, and account takeover cases with Mimecast and Abnormal Security, including executive/VIP user investigations.</li>
+                <li>Analyze suspicious files and code with Intezer to support threat attribution and investigation decisions.</li>
+                <li>Perform host-level hunting with KQL across Microsoft Sentinel and Defender XDR, mapping activity to MITRE ATT&amp;CK and identifying coverage gaps.</li>
+                <li>Collaborate with detection and response teams to develop and tune detections, reduce false positives, and maintain detection logic, runbooks, and incident response playbooks.</li>
+                <li>Apply Python and Tines automation to investigation, enrichment, and reporting workflows, improving MTA from 15 minutes to 10 seconds and removing manual toil.</li>
+                <li>Support SOC process improvements, shift handovers, stakeholder reporting, and continuous learning; recognized with the FY26 Customer Champion Award.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <div class="timeline-meta"><span>2023 — 2025</span><i></i></div>
+            <div>
+              <h3>IG Group</h3>
+              <p class="role">Associate Security Operations Analyst</p>
+              <p>
+                Owned end-to-end response across endpoint, identity, network, and cloud
+                environments using multiple enterprise SIEM platforms.
+              </p>
+              <ul>
+                <li>Monitored, triaged, and investigated high-fidelity alerts across network, endpoint, identity, and cloud environments using Splunk, Google Chronicle, QRadar, and Exabeam.</li>
+                <li>Created searches and alerts and owned end-to-end incident response for insider threats, unauthorized data exfiltration, and compromised infrastructure.</li>
+                <li>Conducted host and network forensic investigations into malware infections and advanced phishing campaigns, isolating root causes and preventing recurrence.</li>
+                <li>Led corporate Vulnerability Management, using Nessus to validate and prioritize critical exposures and guide remediation efforts.</li>
+                <li>Audited and implemented access control enhancements and security requests in alignment with enterprise security policies.</li>
+                <li>Documented investigations, actions, findings, and post-incident reviews for resolution, handover, and stakeholder visibility.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <div class="timeline-meta"><span>2023</span><i></i></div>
+            <div>
+              <h3>Login2Xplore</h3>
+              <p class="role">Full Stack Developer Intern</p>
+              <p>
+                Built secure web applications and role-based document controls using
+                Java, React, MongoDB, AWS, and JWT architecture.
+              </p>
+              <ul>
+                <li>Developed applications with Java Spring Boot, ReactJS, MongoDB, and AWS while following secure coding standards.</li>
+                <li>Engineered a centralized, role-based document management platform with strict data isolation and access controls.</li>
+                <li>Implemented authentication and session management using secure JWT architecture.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+        <div class="experience-certifications">
+          <div class="certification-heading">
+            <p class="section-label">[ CERTIFICATIONS / 06 ]</p>
+            <p>Verified credentials across cloud, operations, and defensive security.</p>
+          </div>
+          <div class="certification-grid">
+            <div class="cert-card"><span>01 / MICROSOFT</span><strong>SC-500</strong><small>Cloud and AI Security Engineer Associate</small><i>VERIFIED</i></div>
+            <div class="cert-card"><span>02 / MICROSOFT</span><strong>SC-200</strong><small>Security Operations Analyst</small><i>VERIFIED</i></div>
+            <div class="cert-card"><span>03 / COMPTIA</span><strong>Security+</strong><small>CompTIA Security+</small><i>VERIFIED</i></div>
+            <div class="cert-card"><span>04 / CISCO</span><strong>CEH</strong><small>Certified Ethical Hacker</small><i>VERIFIED</i></div>
+            <div class="cert-card"><span>05 / FORTINET</span><strong>NSE 3</strong><small>Network Security Expert — Certified Associate</small><i>VERIFIED</i></div>
+            <div class="cert-card"><span>06 / AMAZON</span><strong>AWS</strong><small>AWS Security Fundamentals</small><i>VERIFIED</i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="arsenal section" id="arsenal">
+        <div class="section-heading">
+          <div>
+            <p class="section-label">[ 03 / DEFENSE ARSENAL ]</p>
+            <h2>My working stack.<br />Ranked by use.</h2>
+          </div>
+          <p>Primary tools are the platforms used most often in day-to-day operations. Select a category to narrow the stack.</p>
+        </div>
+
+        <div class="tool-controls" role="toolbar" aria-label="Filter tools">
+          <button class="tool-filter active" type="button" data-filter="all">All tools</button>
+          <button class="tool-filter" type="button" data-filter="primary">Usually work with</button>
+          <button class="tool-filter" type="button" data-filter="siem">SIEM / EDR</button>
+          <button class="tool-filter" type="button" data-filter="automation">SOAR / Automation</button>
+          <button class="tool-filter" type="button" data-filter="investigation">Email / Investigation</button>
+        </div>
+
+        <div class="tool-grid">
+          <article class="tool-card primary" data-category="primary siem">
+            <div class="tool-card-top"><span>01 / SIEM</span><b>PRIMARY</b></div>
+            <h3>Microsoft Sentinel</h3><p>KQL investigations · detections · incident correlation</p>
+          </article>
+          <article class="tool-card primary" data-category="primary siem">
+            <div class="tool-card-top"><span>02 / EDR</span><b>PRIMARY</b></div>
+            <h3>CrowdStrike Falcon</h3><p>Endpoint investigation · containment · threat hunting</p>
+          </article>
+          <article class="tool-card primary" data-category="primary siem">
+            <div class="tool-card-top"><span>03 / XDR</span><b>PRIMARY</b></div>
+            <h3>Microsoft Defender XDR</h3><p>Cross-domain detection · host hunting · response</p>
+          </article>
+          <article class="tool-card primary" data-category="primary automation">
+            <div class="tool-card-top"><span>05 / AUTOMATION</span><b>PRIMARY</b></div>
+            <h3>Python</h3><p>Enrichment · workflows · reporting · investigation tooling</p>
+          </article>
+          <article class="tool-card primary" data-category="primary automation">
+            <div class="tool-card-top"><span>06 / SOAR</span><b>PRIMARY</b></div>
+            <h3>Tines</h3><p>Automated triage · enrichment · acknowledgement · reporting</p>
+          </article>
+          <article class="tool-card primary" data-category="primary investigation">
+            <div class="tool-card-top"><span>08 / EMAIL</span><b>PRIMARY</b></div>
+            <h3>Mimecast / Abnormal</h3><p>Phishing · BEC · account takeover investigation</p>
+          </article>
+          <article class="tool-card " data-category="">
+            <div class="tool-card-top"><span>04 / SIEM</span><b></b></div>
+            <h3>Splunk</h3><p>SPL searches · alerting · incident analysis</p>
+          </article>
+          <article class="tool-card" data-category="siem"><div class="tool-card-top"><span>SIEM</span></div><h3>Chronicle / QRadar / Exabeam</h3><p>Alert triage · searches · investigation</p></article>
+          <article class="tool-card" data-category="siem"><div class="tool-card-top"><span>EDR / NETWORK</span></div><h3>Rapid7 / ExtraHop</h3><p>Endpoint and network telemetry analysis</p></article>
+          <article class="tool-card" data-category="investigation"><div class="tool-card-top"><span>INVESTIGATION</span></div><h3>Intezer / Nessus / Recorded Future</h3><p>Malware analysis · vulnerability validation</p></article>
+          <article class="tool-card" data-category="investigation"><div class="tool-card-top"><span>ASSESSMENT</span></div><h3>Burp Suite</h3><p>Web application security testing</p></article>
+          <article class="tool-card" data-category="automation"><div class="tool-card-top"><span>AUTOMATION</span></div><h3>D3 Security / SPL / SQL</h3><p>SOAR operations · Splunk searches · data analysis</p></article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p class="section-label">[ 04 / SECURE CHANNEL ]</p>
+        <h2>Have a difficult signal<br />to investigate?</h2>
+        <a href="mailto:kumarguptaankit189@gmail.com">kumarguptaankit189@gmail.com <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <p>ANKIT KUMAR GUPTA © 2026</p>
+      <p>BENGALURU, INDIA / 12.9716° N, 77.5946° E</p>
+      <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
